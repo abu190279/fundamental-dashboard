@@ -1,0 +1,204 @@
+2026-12-19 20:31:58,686 - INFO - OK: NVDA Debt-to-Equity (0.15) sehat.
+2026-12-19 20:31:58,686 - INFO - OK: NVDA Current Ratio (4.08) sehat.
+2026-12-19 20:31:58,686 - INFO - OK: NVDA ROE (117.36%) sehat.
+2026-12-19 20:31:58,686 - INFO - OK: NVDA Debt Maturity Risk (low) aman.
+2026-12-19 20:31:58,686 - INFO - OK: NVDA Expansion Score (3) baik.
+2026-12-19 20:31:58,686 - INFO - OK: NVDA CapEx-to-Revenue (0.00) sehat.
+2026-12-19 20:31:58,686 - INFO - OK: NVDA Net Debt-to-EBITDA (-0.16) sehat.
+2026-12-19 20:31:58,686 - INFO - WARNING: NVDA FCF Conversion (0.34) < 0.5
+2026-12-19 20:31:58,686 - INFO - OK: NVDA Forward P/E (8.50) sehat.
+2026-12-19 20:31:58,686 - INFO - OK: NVDA Price-to-Cash Flow (0.00) sehat.
+2026-12-19 20:31:58,687 - INFO - WARNING: NVDA EV/EBITDA (13.78) > 12.0
+2026-12-19 20:31:58,687 - INFO - WARNING: NVDA ROIC (0.00%) < 12%
+2026-12-19 20:31:58,687 - INFO - OK: NVDA Quick Ratio (2.90) sehat.
+2026-12-19 20:31:58,687 - INFO - WARNING: NVDA Inventory Turnover (0.00) < 4.0
+2026-12-19 20:31:58,687 - INFO - OK: NVDA FCF per Share is positive.
+2026-12-19 20:31:58,687 - INFO - OK: NVDA Book Value per Share is positive.
+2026-12-19 20:31:58,687 - INFO - WARNING: NVDA Earnings Surprise (-42.61%) < 2%
+2026-12-19 20:32:49,678 - INFO - OK: NVDA Debt-to-Equity (0.15) sehat.
+2026-12-19 20:32:49,678 - INFO - OK: NVDA Current Ratio (4.08) sehat.
+2026-12-19 20:32:49,678 - INFO - OK: NVDA ROE (117.36%) sehat.
+2026-12-19 20:32:49,678 - INFO - OK: NVDA Debt Maturity Risk (low) aman.
+2026-12-19 20:32:49,678 - INFO - OK: NVDA Expansion Score (3) baik.
+2026-12-19 20:32:49,678 - INFO - OK: NVDA CapEx-to-Revenue (0.00) sehat.
+2026-12-19 20:32:49,678 - INFO - OK: NVDA Net Debt-to-EBITDA (-0.16) sehat.
+2026-12-19 20:32:49,679 - INFO - WARNING: NVDA FCF Conversion (0.34) < 0.5
+2026-12-19 20:32:49,679 - INFO - OK: NVDA Forward P/E (8.50) sehat.
+2026-12-19 20:32:49,679 - INFO - OK: NVDA Price-to-Cash Flow (0.00) sehat.
+2026-12-19 20:32:49,679 - INFO - WARNING: NVDA EV/EBITDA (13.78) > 12.0
+2026-12-19 20:32:49,679 - INFO - WARNING: NVDA ROIC (0.00%) < 12%
+2026-12-19 20:32:49,679 - INFO - OK: NVDA Quick Ratio (2.90) sehat.
+2026-12-19 20:32:49,679 - INFO - WARNING: NVDA Inventory Turnover (0.00) < 4.0
+2026-12-19 20:32:49,679 - INFO - OK: NVDA FCF per Share is positive.
+2026-12-19 20:32:49,679 - INFO - OK: NVDA Book Value per Share is positive.
+2026-12-19 20:32:49,679 - INFO - WARNING: NVDA Earnings Surprise (-42.61%) < 2%
+2026-12-19 20:33:06,840 - INFO - OK: AAPL Debt-to-Equity (0.84) sehat.
+2026-12-19 20:33:06,840 - INFO - WARNING: AAPL Current Ratio (1.02) < 1.5
+2026-12-19 20:33:06,840 - INFO - OK: AAPL ROE (142.26%) sehat.
+2026-12-19 20:33:06,841 - INFO - OK: AAPL Debt Maturity Risk (low) aman.
+2026-12-19 20:33:06,841 - INFO - OK: AAPL Expansion Score (3) baik.
+2026-12-19 20:33:06,841 - INFO - OK: AAPL CapEx-to-Revenue (0.00) sehat.
+2026-12-19 20:33:06,841 - INFO - OK: AAPL Net Debt-to-EBITDA (0.22) sehat.
+2026-12-19 20:33:06,841 - INFO - OK: AAPL FCF Conversion (0.80) sehat.
+2026-12-19 20:33:06,841 - INFO - WARNING: AAPL Forward P/E (31.95) > 25.0
+2026-12-19 20:33:06,841 - INFO - OK: AAPL Price-to-Cash Flow (0.00) sehat.
+2026-12-19 20:33:06,841 - INFO - WARNING: AAPL EV/EBITDA (28.84) > 12.0
+2026-12-19 20:33:06,841 - INFO - WARNING: AAPL ROIC (0.00%) < 12%
+2026-12-19 20:33:06,841 - INFO - WARNING: AAPL Quick Ratio (0.83) < 1.0
+2026-12-19 20:33:06,841 - INFO - WARNING: AAPL Inventory Turnover (0.00) < 4.0
+2026-12-19 20:33:06,841 - INFO - OK: AAPL FCF per Share is positive.
+2026-12-19 20:33:06,841 - INFO - OK: AAPL Book Value per Share is positive.
+2026-12-19 20:33:06,841 - INFO - WARNING: AAPL Earnings Surprise (-12.70%) < 2%
+2026-12-19 20:33:06,853 - INFO - OK: MSFT Debt-to-Equity (0.28) sehat.
+2026-12-19 20:33:06,853 - INFO - WARNING: MSFT Current Ratio (1.23) < 1.5
+2026-12-19 20:33:06,853 - INFO - OK: MSFT ROE (34.22%) sehat.
+2026-12-19 20:33:06,853 - INFO - OK: MSFT Debt Maturity Risk (low) aman.
+2026-12-19 20:33:06,853 - INFO - OK: MSFT Expansion Score (3) baik.
+2026-12-19 20:33:06,853 - INFO - OK: MSFT CapEx-to-Revenue (0.00) sehat.
+2026-12-19 20:33:06,854 - INFO - OK: MSFT Net Debt-to-EBITDA (0.34) sehat.
+2026-12-19 20:33:06,854 - INFO - WARNING: MSFT FCF Conversion (0.02) < 0.5
+2026-12-19 20:33:06,854 - INFO - OK: MSFT Forward P/E (18.64) sehat.
+2026-12-19 20:33:06,854 - INFO - OK: MSFT Price-to-Cash Flow (0.00) sehat.
+2026-12-19 20:33:06,854 - INFO - WARNING: MSFT EV/EBITDA (16.66) > 12.0
+2026-12-19 20:33:06,854 - INFO - WARNING: MSFT ROIC (0.00%) < 12%
+2026-12-19 20:33:06,854 - INFO - OK: MSFT Quick Ratio (1.07) sehat.
+2026-12-19 20:33:06,854 - INFO - WARNING: MSFT Inventory Turnover (0.00) < 4.0
+2026-12-19 20:33:06,854 - INFO - OK: MSFT FCF per Share is positive.
+2026-12-19 20:33:06,854 - INFO - OK: MSFT Book Value per Share is positive.
+2026-12-19 20:33:06,854 - INFO - WARNING: MSFT Earnings Surprise (-21.03%) < 2%
+2026-12-19 20:33:06,855 - INFO - OK: NVDA Debt-to-Equity (0.15) sehat.
+2026-12-19 20:33:06,855 - INFO - OK: NVDA Current Ratio (4.08) sehat.
+2026-12-19 20:33:06,855 - INFO - OK: NVDA ROE (117.36%) sehat.
+2026-12-19 20:33:06,855 - INFO - OK: NVDA Debt Maturity Risk (low) aman.
+2026-12-19 20:33:06,855 - INFO - OK: NVDA Expansion Score (3) baik.
+2026-12-19 20:33:06,855 - INFO - OK: NVDA CapEx-to-Revenue (0.00) sehat.
+2026-12-19 20:33:06,855 - INFO - OK: NVDA Net Debt-to-EBITDA (-0.16) sehat.
+2026-12-19 20:33:06,855 - INFO - WARNING: NVDA FCF Conversion (0.34) < 0.5
+2026-12-19 20:33:06,855 - INFO - OK: NVDA Forward P/E (8.50) sehat.
+2026-12-19 20:33:06,855 - INFO - OK: NVDA Price-to-Cash Flow (0.00) sehat.
+2026-12-19 20:33:06,855 - INFO - WARNING: NVDA EV/EBITDA (13.78) > 12.0
+2026-12-19 20:33:06,855 - INFO - WARNING: NVDA ROIC (0.00%) < 12%
+2026-12-19 20:33:06,855 - INFO - OK: NVDA Quick Ratio (2.90) sehat.
+2026-12-19 20:33:06,856 - INFO - WARNING: NVDA Inventory Turnover (0.00) < 4.0
+2026-12-19 20:33:06,856 - INFO - OK: NVDA FCF per Share is positive.
+2026-12-19 20:33:06,856 - INFO - OK: NVDA Book Value per Share is positive.
+2026-12-19 20:33:06,856 - INFO - WARNING: NVDA Earnings Surprise (-42.61%) < 2%
+2026-12-19 20:33:06,863 - INFO - OK: TLKM Debt-to-Equity (0.00) sehat.
+2026-12-19 20:33:06,863 - INFO - WARNING: TLKM Current Ratio (0.00) < 1.5
+2026-12-19 20:33:06,863 - INFO - WARNING: TLKM ROE (0.00%) < 15%
+2026-12-19 20:33:06,863 - INFO - OK: TLKM Debt Maturity Risk (low) aman.
+2026-12-19 20:33:06,864 - INFO - OK: TLKM Expansion Score (3) baik.
+2026-12-19 20:33:06,864 - INFO - OK: TLKM CapEx-to-Revenue (0.00) sehat.
+2026-12-19 20:33:06,864 - INFO - OK: TLKM Net Debt-to-EBITDA (0.00) sehat.
+2026-12-19 20:33:06,864 - INFO - WARNING: TLKM FCF Conversion (0.00) < 0.5
+2026-12-19 20:33:06,864 - INFO - OK: TLKM Forward P/E (0.00) sehat.
+2026-12-19 20:33:06,864 - INFO - OK: TLKM Price-to-Cash Flow (0.00) sehat.
+2026-12-19 20:33:06,864 - INFO - OK: TLKM EV/EBITDA (0.00) sehat.
+2026-12-19 20:33:06,864 - INFO - WARNING: TLKM ROIC (0.00%) < 12%
+2026-12-19 20:33:06,864 - INFO - WARNING: TLKM Quick Ratio (0.00) < 1.0
+2026-12-19 20:33:06,864 - INFO - WARNING: TLKM Inventory Turnover (0.00) < 4.0
+2026-12-19 20:33:06,864 - INFO - WARNING: TLKM FCF per Share is non-positive.
+2026-12-19 20:33:06,864 - INFO - WARNING: TLKM Book Value per Share is non-positive.
+2026-12-19 20:33:06,864 - INFO - INFO: TLKM Estimasi EPS tidak tersedia.
+2026-12-19 20:33:06,873 - INFO - OK: BRIS Debt-to-Equity (0.00) sehat.
+2026-12-19 20:33:06,873 - INFO - WARNING: BRIS Current Ratio (0.00) < 1.5
+2026-12-19 20:33:06,873 - INFO - WARNING: BRIS ROE (0.00%) < 15%
+2026-12-19 20:33:06,873 - INFO - OK: BRIS Debt Maturity Risk (low) aman.
+2026-12-19 20:33:06,873 - INFO - OK: BRIS Expansion Score (3) baik.
+2026-12-19 20:33:06,873 - INFO - OK: BRIS CapEx-to-Revenue (0.00) sehat.
+2026-12-19 20:33:06,873 - INFO - OK: BRIS Net Debt-to-EBITDA (0.00) sehat.
+2026-12-19 20:33:06,873 - INFO - WARNING: BRIS FCF Conversion (0.00) < 0.5
+2026-12-19 20:33:06,873 - INFO - OK: BRIS Forward P/E (0.00) sehat.
+2026-12-19 20:33:06,873 - INFO - OK: BRIS Price-to-Cash Flow (0.00) sehat.
+2026-12-19 20:33:06,873 - INFO - OK: BRIS EV/EBITDA (0.00) sehat.
+2026-12-19 20:33:06,873 - INFO - WARNING: BRIS ROIC (0.00%) < 12%
+2026-12-19 20:33:06,874 - INFO - WARNING: BRIS Quick Ratio (0.00) < 1.0
+2026-12-19 20:33:06,874 - INFO - WARNING: BRIS Inventory Turnover (0.00) < 4.0
+2026-12-19 20:33:06,874 - INFO - WARNING: BRIS FCF per Share is non-positive.
+2026-12-19 20:33:06,874 - INFO - WARNING: BRIS Book Value per Share is non-positive.
+2026-12-19 20:33:06,874 - INFO - INFO: BRIS Estimasi EPS tidak tersedia.
+2026-12-19 20:33:06,881 - INFO - OK: ADRO Debt-to-Equity (0.00) sehat.
+2026-12-19 20:33:06,881 - INFO - WARNING: ADRO Current Ratio (0.00) < 1.5
+2026-12-19 20:33:06,881 - INFO - WARNING: ADRO ROE (0.00%) < 15%
+2026-12-19 20:33:06,881 - INFO - OK: ADRO Debt Maturity Risk (low) aman.
+2026-12-19 20:33:06,881 - INFO - OK: ADRO Expansion Score (3) baik.
+2026-12-19 20:33:06,881 - INFO - OK: ADRO CapEx-to-Revenue (0.00) sehat.
+2026-12-19 20:33:06,881 - INFO - OK: ADRO Net Debt-to-EBITDA (0.00) sehat.
+2026-12-19 20:33:06,881 - INFO - WARNING: ADRO FCF Conversion (0.00) < 0.5
+2026-12-19 20:33:06,881 - INFO - OK: ADRO Forward P/E (0.00) sehat.
+2026-12-19 20:33:06,881 - INFO - OK: ADRO Price-to-Cash Flow (0.00) sehat.
+2026-12-19 20:33:06,881 - INFO - OK: ADRO EV/EBITDA (0.00) sehat.
+2026-12-19 20:33:06,881 - INFO - WARNING: ADRO ROIC (0.00%) < 12%
+2026-12-19 20:33:06,881 - INFO - WARNING: ADRO Quick Ratio (0.00) < 1.0
+2026-12-19 20:33:06,882 - INFO - WARNING: ADRO Inventory Turnover (0.00) < 4.0
+2026-12-19 20:33:06,882 - INFO - WARNING: ADRO FCF per Share is non-positive.
+2026-12-19 20:33:06,882 - INFO - WARNING: ADRO Book Value per Share is non-positive.
+2026-12-19 20:33:06,882 - INFO - INFO: ADRO Estimasi EPS tidak tersedia.
+2026-12-19 20:33:06,891 - INFO - OK: GOOGL Debt-to-Equity (0.22) sehat.
+2026-12-19 20:33:06,891 - INFO - OK: GOOGL Current Ratio (2.79) sehat.
+2026-12-19 20:33:06,891 - INFO - OK: GOOGL ROE (44.29%) sehat.
+2026-12-19 20:33:06,891 - INFO - OK: GOOGL Debt Maturity Risk (low) aman.
+2026-12-19 20:33:06,891 - INFO - OK: GOOGL Expansion Score (3) baik.
+2026-12-19 20:33:06,891 - INFO - OK: GOOGL CapEx-to-Revenue (0.00) sehat.
+2026-12-19 20:33:06,891 - INFO - OK: GOOGL Net Debt-to-EBITDA (-0.62) sehat.
+2026-12-19 20:33:06,891 - INFO - WARNING: GOOGL FCF Conversion (-0.00) < 0.5
+2026-12-19 20:33:06,891 - INFO - OK: GOOGL Forward P/E (18.35) sehat.
+2026-12-19 20:33:06,891 - INFO - OK: GOOGL Price-to-Cash Flow (0.00) sehat.
+2026-12-19 20:33:06,892 - INFO - WARNING: GOOGL EV/EBITDA (18.20) > 12.0
+2026-12-19 20:33:06,892 - INFO - WARNING: GOOGL ROIC (0.00%) < 12%
+2026-12-19 20:33:06,892 - INFO - OK: GOOGL Quick Ratio (2.51) sehat.
+2026-12-19 20:33:06,892 - INFO - WARNING: GOOGL Inventory Turnover (0.00) < 4.0
+2026-12-19 20:33:06,892 - INFO - WARNING: GOOGL FCF per Share is non-positive.
+2026-12-19 20:33:06,892 - INFO - OK: GOOGL Book Value per Share is positive.
+2026-12-19 20:33:06,892 - INFO - OK: GOOGL Earnings Surprise (24.36%) sehat.
+2026-12-19 20:33:06,902 - INFO - OK: META Debt-to-Equity (0.42) sehat.
+2026-12-19 20:33:06,902 - INFO - OK: META Current Ratio (1.90) sehat.
+2026-12-19 20:33:06,902 - INFO - OK: META ROE (32.26%) sehat.
+2026-12-19 20:33:06,903 - INFO - OK: META Debt Maturity Risk (low) aman.
+2026-12-19 20:33:06,903 - INFO - OK: META Expansion Score (3) baik.
+2026-12-19 20:33:06,903 - INFO - OK: META CapEx-to-Revenue (0.00) sehat.
+2026-12-19 20:33:06,903 - INFO - OK: META Net Debt-to-EBITDA (0.28) sehat.
+2026-12-19 20:33:06,903 - INFO - WARNING: META FCF Conversion (0.22) < 0.5
+2026-12-19 20:33:06,903 - INFO - OK: META Forward P/E (20.04) sehat.
+2026-12-19 20:33:06,903 - INFO - OK: META Price-to-Cash Flow (0.00) sehat.
+2026-12-19 20:33:06,903 - INFO - WARNING: META EV/EBITDA (15.95) > 12.0
+2026-12-19 20:33:06,903 - INFO - WARNING: META ROIC (0.00%) < 12%
+2026-12-19 20:33:06,903 - INFO - OK: META Quick Ratio (1.67) sehat.
+2026-12-19 20:33:06,903 - INFO - WARNING: META Inventory Turnover (0.00) < 4.0
+2026-12-19 20:33:06,903 - INFO - OK: META FCF per Share is positive.
+2026-12-19 20:33:06,903 - INFO - OK: META Book Value per Share is positive.
+2026-12-19 20:33:06,903 - INFO - WARNING: META Earnings Surprise (-17.57%) < 2%
+2026-12-19 20:33:06,905 - INFO - OK: KLBF Debt-to-Equity (0.00) sehat.
+2026-12-19 20:33:06,905 - INFO - WARNING: KLBF Current Ratio (0.00) < 1.5
+2026-12-19 20:33:06,905 - INFO - WARNING: KLBF ROE (0.00%) < 15%
+2026-12-19 20:33:06,905 - INFO - OK: KLBF Debt Maturity Risk (low) aman.
+2026-12-19 20:33:06,905 - INFO - OK: KLBF Expansion Score (3) baik.
+2026-12-19 20:33:06,905 - INFO - OK: KLBF CapEx-to-Revenue (0.00) sehat.
+2026-12-19 20:33:06,905 - INFO - OK: KLBF Net Debt-to-EBITDA (0.00) sehat.
+2026-12-19 20:33:06,905 - INFO - WARNING: KLBF FCF Conversion (0.00) < 0.5
+2026-12-19 20:33:06,905 - INFO - OK: KLBF Forward P/E (0.00) sehat.
+2026-12-19 20:33:06,905 - INFO - OK: KLBF Price-to-Cash Flow (0.00) sehat.
+2026-12-19 20:33:06,905 - INFO - OK: KLBF EV/EBITDA (0.00) sehat.
+2026-12-19 20:33:06,905 - INFO - WARNING: KLBF ROIC (0.00%) < 12%
+2026-12-19 20:33:06,905 - INFO - WARNING: KLBF Quick Ratio (0.00) < 1.0
+2026-12-19 20:33:06,906 - INFO - WARNING: KLBF Inventory Turnover (0.00) < 4.0
+2026-12-19 20:33:06,906 - INFO - WARNING: KLBF FCF per Share is non-positive.
+2026-12-19 20:33:06,906 - INFO - WARNING: KLBF Book Value per Share is non-positive.
+2026-12-19 20:33:06,906 - INFO - INFO: KLBF Estimasi EPS tidak tersedia.
+2026-12-19 20:33:06,907 - INFO - OK: ICBP Debt-to-Equity (0.00) sehat.
+2026-12-19 20:33:06,907 - INFO - WARNING: ICBP Current Ratio (0.00) < 1.5
+2026-12-19 20:33:06,907 - INFO - WARNING: ICBP ROE (0.00%) < 15%
+2026-12-19 20:33:06,907 - INFO - OK: ICBP Debt Maturity Risk (low) aman.
+2026-12-19 20:33:06,907 - INFO - OK: ICBP Expansion Score (3) baik.
+2026-12-19 20:33:06,907 - INFO - OK: ICBP CapEx-to-Revenue (0.00) sehat.
+2026-12-19 20:33:06,907 - INFO - OK: ICBP Net Debt-to-EBITDA (0.00) sehat.
+2026-12-19 20:33:06,907 - INFO - WARNING: ICBP FCF Conversion (0.00) < 0.5
+2026-12-19 20:33:06,907 - INFO - OK: ICBP Forward P/E (0.00) sehat.
+2026-12-19 20:33:06,907 - INFO - OK: ICBP Price-to-Cash Flow (0.00) sehat.
+2026-12-19 20:33:06,907 - INFO - OK: ICBP EV/EBITDA (0.00) sehat.
+2026-12-19 20:33:06,907 - INFO - WARNING: ICBP ROIC (0.00%) < 12%
+2026-12-19 20:33:06,907 - INFO - WARNING: ICBP Quick Ratio (0.00) < 1.0
+2026-12-19 20:33:06,908 - INFO - WARNING: ICBP Inventory Turnover (0.00) < 4.0
+2026-12-19 20:33:06,908 - INFO - WARNING: ICBP FCF per Share is non-positive.
+2026-12-19 20:33:06,908 - INFO - WARNING: ICBP Book Value per Share is non-positive.
+2026-12-19 20:33:06,908 - INFO - INFO: ICBP Estimasi EPS tidak tersedia.
